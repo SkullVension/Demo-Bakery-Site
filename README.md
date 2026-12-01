@@ -21,3 +21,11 @@ A simple, lightweight web utility project.
 
 ## 📜 License
 MIT License
+
+---
+
+## 🔄 Redesign
+
+- Warm, artisan-inspired visual overhaul with new hero and marquee
+- Rebuilt bake schedule, crafts, and contact sections
+- Validated WhatsApp order form, live open/closed status, and a mobile call bar
